@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/login.css">
+    <title>login</title>
+</head>
+<body>
+    <main>
+        <section id="imagem">
+            <p>
+                VENHA CONHERCER ANGOLA
+            </p>
+        </section>
+        <div class="formulario">
+            <form action="" method="post" autocomplete="off">
+                <h1>Login</h1>
+                <div class="container">
+                    <div class="filho">
+                        <div class="labels">
+                            <div id="label">
+                                <label for="email">Usuário</label>
+                            </div>
+                            <div id="entrada">
+                                <input type="email" name="email" id="email" placeholder="Nome / Email..." class="entradas">
+                            </div>
+                        </div>
+                       <div class="labels">
+                            <div id="label">
+                                <label for="senha">Senha</label>
+                            </div>
+                            <div id="entrada">
+                                <input type="password" name="senha" id="senha" required placeholder="digite a sua senha..." class="entradas">
+                                <i class="fa-regular fa-eye-slash password-icon"></i>
+                            </div>
+                        </div>
+            
+                    </div>
+                </div>
+            
+                <div id="btn">
+                    <button class="entradas" type="submit" onclick ="logar(); return false">Entrar</button>
+                </div>
+                <p>Esquece a senha | <a href="cadastro.html">Cadastre-se</a></p>
+            </form>
+        </div>
+    </main>
+
+    <script src="../js/login.js"></script>
+</body>
+</html>

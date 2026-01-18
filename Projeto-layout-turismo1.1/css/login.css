@@ -1,0 +1,132 @@
+@charset "utf-8";
+:root{/*Configuracoes variaveis globais das cores*/
+    --cor-ango1:#000000;
+    --cor-ango2:#ffff00;
+    --cor-ango3:#ff0000;
+    --cor-ango4:#ffffff;
+    --cor-ango5:#e79e9e;
+    --cor-ango6:#e0dbdb;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    height: 100vh;
+    background-color:  #f0860e;
+}
+main{
+    height: 100vh;
+    display: flex;
+    background-color: #ffffff;
+
+    #imagem{
+        width: 60%;
+        background-color: #f0860e;
+        background-image: url("../image/tundavala-gap.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        p{
+            background-color: #f38a1167;
+            padding: 20px;
+            text-align: center;
+            color: #ffffff;
+            font-weight: bolder;
+            font-size: 3em;
+            width: 550px;
+            text-align: center;
+            line-height: 60px;
+            text-shadow:  0px 10px 15px -3px rgba(0, 0, 0, 0.411);
+        }
+    }
+
+    .formulario{
+        width: 40%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        h1{
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: #f38a11;
+        }
+        input{
+            padding: 17px 25px;
+            width: 100%;
+            border: none;
+            border-radius: 8px;
+            margin: 15px 0px;
+            box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.2);
+        }
+        input{
+            outline: none;
+        }
+        input:focus-within{
+            outline: 2px solid #f0860e;
+        }
+        input:-webkit-autofill{
+            -webkit-box-shadow: 0 0 0 1000px #f8b47c inset ! important;
+            color: #000;
+        }
+
+        label{
+            color: #747070;
+        }
+        .entradas{
+            width: 350px;
+        }
+
+        button{
+            background-color: #f0860e;
+            border: none;
+            padding: 17px 25px;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 500;
+            color: #ffff;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: #f8a74a;
+            transition: 0.4s;
+        }
+
+        p{
+            margin-top: 25px;
+            text-align: center;
+
+            a{
+                text-decoration: none;
+                color: #f0860e;
+                font-weight: bold;
+                cursor: pointer;
+            }
+            a:hover{
+                text-decoration: underline;
+                transition: 0.4s;
+            }
+        }
+    }
+}
+@media screen and (max-wdth:500px){
+    main{
+        display: none;
+    }
+    #imagem{
+        width: 0%;        
+    }
+    .formulario{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}

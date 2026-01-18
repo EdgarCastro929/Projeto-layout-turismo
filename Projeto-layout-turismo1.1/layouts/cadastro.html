@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/cadastro.css">
+    <link rel="stylesheet" href="../fontawesome/css/all.min.css">
+    <title>Cadastro-se</title>
+</head>
+<body>
+    <div class="banner"></div>
+    <main id="form-container">
+        <div id="form-header">
+            <h1 id="form-title">Cadastro</h1>
+        </div>
+        <div class="container">
+            <form action="" method="post">
+                <div id="input-container">
+                    <div class="input-box">
+                        <label for="name" class="form-label">
+                            Nome
+                        </label>
+                        <div class="input-field">
+                            <input type="text" name="name" id="name" class="form-control" placeholder="Digite o Nome...">
+                            <i class="fa-regular fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="input-box">
+                        <label for="ultimo-nome" class="form-label">
+                            Sobrenome
+                        </label>
+                        <div class="input-field">
+                            <input type="text" name="ultimo-nome" id="ultimo-nome" class="form-control" placeholder="Digite o Sobrenome...">
+                            <i class="fa-regular fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="input-box">
+                        <label for="nasci" class="form-label">
+                            Nascimento
+                        </label>
+                        <div class="input-field">
+                            <input type="date" name="nasci" id="idnascimento" class="form-control">
+                        </div>
+                    </div>
+                    <div class="input-box">
+                        <label for="email" class="form-label">
+                            Email
+                        </label>
+                        <div class="input-field">
+                            <input type="email" name="email" id="email" class="form-control" placeholder="Digite o seu Email...">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                    </div>
+            
+                    <div class="input-box">
+                        <label for="telefone" class="form-label">
+                            Telefone
+                        </label>
+                        <div class="input-field">
+                            <input type="tel" name="telefone" id="telefone" class="form-control" placeholder="(+244) _ _ _ _ _ _ _ _ _">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                    </div>
+                    <div class="input-box">
+                        <label for="nacionalidade" class="form-label">
+                            Nacionalidade
+                        </label>
+                        <div class="input-field">
+                            <input list="nacionalidades" name="nacionalidade" placeholder="Escolha a nacionalidade..." id="escolher">
+                            <datalist id="nacionalidades">
+                                <option value="Angola">Angola</option>
+                                <option value="Brasileira">Brasileira</option>
+                                <option value="Americana">Americana</option>
+                                <option value="Japonesa">Japonesa</option>
+                                <option value="Russo">Russo</option>
+                            </datalist>
+                        </div>
+                    </div>
+                    <div class="input-box">
+                        <label for="senha" class="form-label">
+                            Senha
+                        </label>
+                        <div class="input-field">
+                            <input type="password" name="senha" id="senha" class="form-control" placeholder="*******">
+                            <i class="fa-regular fa-eye-slash password'icn                   "></i>
+                        </div>
+                    </div>
+                    <div class="input-box">
+                        <label for="Confsenha" class="form-label">
+                            confirmar Senha
+                        </label>
+                        <div class="input-field">
+                            <input type="password" name="Confsenha" id="Confsenha" class="form-control" placeholder="*******">
+                            <i class="fa-regular fa-eye-slash password-icon"></i>
+                        </div>
+                    </div>
+                    <div class="radio-container">
+                        <label class="form-label">Gênero</label>
+                        <div id="gender-inputs">
+                            <div class="radio-box">
+                                <input type="radio" name="gender" id="female" class="form-control" value="female">
+            
+                                <label for="female" class="form-label">
+                                    Feminino
+                                </label>
+                            </div>
+                            <div class="radio-box">
+                                <input type="radio" name="gender" id="male" class="form-control" value="male">
+            
+                                <label for="male" class="form-label">
+                                    Masculino
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button type="submit" class="btn-default">Cadastrar</button>
+            </form>
+            <p>Se já tiver uma conta faça <a href="login.html">Login</a>.</p>
+        </div>
+    </main>
+    <script src="../js/olho.js"></script>
+</body>
+</html>

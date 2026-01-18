@@ -1,0 +1,309 @@
+@charset "UTF-8";
+*{
+    margin: 0px;
+    padding: 0px;
+}
+:root{/*Configuracoes variaveis globais das cores*/
+    --cor-ango1:#000000;
+    --cor-ango2:#ffff00;
+    --cor-ango3:#ff0000;
+    --cor-ango4:#ffffff;
+    --cor-ango5:#e79e9e;
+    --cor-ango6:#e0dbdb;
+}
+html{
+    background-color: var(--cor-ango3);
+}
+body{/*Corpo principal do site-----------------------------*/
+    background-color: var(--cor-ango4);
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{/*Configuracoes do cabecalho*/
+    color: white;
+    background-color: var(--cor-ango1);
+    display: flex;
+    justify-content: space-around;
+    height: 80px;
+    align-items: center;
+    background-attachment: fixed;
+    /*Configuracoes para por o header fixo*/
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+header .menu{/*Configuracoes do menu------------------------*/
+    display: flex;
+    align-items: center;
+}
+header .menu > img{
+    border-radius: 50%;
+}
+header .menu > h1{
+    margin-left: 15px;
+    font-size: 2.6em;
+}
+header .menu h1 > span{
+    color: #f0860e;
+}
+header > menu > a{
+    color: var(--cor-ango4);
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 14pt;
+    font-weight: normal;
+}
+header > menu > a:hover{
+    color: #f0860e;
+    transition: 0.4s;
+}
+/*------------------------------------------------------------------*/
+main  > .banner{/*-----------Configuracoes do banner----------------------*/
+    background-color: var(--cor-ango4);
+    height: 100vh;
+    background-image: url("../image/tundavala-gap.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    text-align: center;
+    padding: 20px;
+    color: var(--cor-ango4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+main .banner > h1{
+    font-size: 48pt;
+    color: var(--cor-ango4);
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.562);
+}
+main .banner > h2{
+    font-size: 16pt;
+    color: var(--cor-ango4);
+
+}
+main .banner > input{
+    width: 150px;
+    padding: 15px 0px;
+    border: none;
+    background-color: #f0860e;
+    border-radius: 15px;
+    font-size: 14pt;
+    font-weight: bold;
+    margin-top: 20px;
+}
+main .banner > input:hover{
+    background-color: var(--cor-ango4);
+    cursor: pointer;
+    transition: 0.5s;
+}
+/*---------------------------------------------*/
+
+.conteudo{
+    height: 100vh;
+    .titulo{
+        text-align: center;
+        padding: 30px 0px;
+        h1{font-size: 2.5em;} 
+    }
+    .locais-Turistico{
+        height: 80vh;
+        display: flex;
+        column-gap: 20px;
+        row-gap: 20px;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 25px;
+        
+
+        .locais{
+            background-color: #f0860e;
+            border-radius: 10px;
+            height: 350px;
+            padding: 7px;
+            flex-basis: 250px;
+            
+            .image{
+                border-radius: 10px;
+                width: 250px;
+                height: 200px;
+                background-image: url("../image/cerraLeba.jpg");
+                background-position: center center;
+                background-size: cover;
+            }
+
+            .dizeres{
+                align-self: flex-end;
+
+                p{
+                    text-align: justify;
+                    line-height: 25px;
+                }
+            }
+            button{
+                padding: 10px;
+                border: none;
+                border-radius: 10px;
+                font-weight: bold;
+                cursor: pointer;
+                background-color: #000000;
+                color: #f0860e;
+                margin-top: 10px;
+            }
+            button:hover{
+                color: #ffca1d;
+            }
+        }
+    }
+}
+
+.viajantes{
+    height: 60vh;
+
+    h1{
+        text-align: center;
+        padding: 40px 0px;
+    }
+    .viajante-filhos{
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: space-around;
+        align-items: center;
+        column-gap: 25px;
+        
+        .img-viajantes{
+            flex-basis: 150px;
+            text-align: center;
+            align-self: ceadmin
+            ;
+
+            
+
+            p{
+                padding-top: 15px;
+            }
+            img{
+                border-radius: 50%;
+                border: 3px solid #f0860e;
+            }
+        }
+    }
+}
+.cultural{
+    padding: 25px;
+
+    .culturas{
+        display: flex;
+        justify-content: space-around;
+        flex-flow: row wrap;
+
+        h1{
+            font-size: 2em;
+            font-weight: bolder;
+        }
+        p{
+            width: 400px;
+            line-height: 25px;
+        }
+        button{
+            border: none;
+            padding: 10px 20px;
+            background-color: #f0860e;
+            font-size: 1em;
+            border-radius:20px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        button:hover{
+            background-color: #f79c34;
+            cursor: pointer;
+            transition: .5s;
+        }
+
+        .cultura1{
+            
+            img{
+                border-radius: 50%;
+                border: 3px solid #f0860e;
+
+            }
+            h2{
+                text-align: center;
+                margin-top: 10px;
+            }
+        }
+    }
+}
+
+.sub-banner{
+    background-image: linear-gradient(to bottom, rgb(139, 59, 59),rgb(235, 11, 11));
+    height: 50vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-image: url("../image/tundavala-gap.jpg");
+
+    .conteudo-banner{
+        color: white;
+        h1{
+            margin-bottom: 10px;
+            font-size: 2.7em;
+            font-weight: bold;
+        }
+        p{
+            margin-bottom: 10px;
+
+        }
+        button{
+            border: none;
+            padding: 10px 20px;
+            background-color: #f0860e;
+            font-size: 1em;
+            border-radius:20px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        button:hover{
+            background-color: #f79c34;
+            cursor: pointer;
+            transition: .5s;
+        }
+    }
+
+    #Video{
+        width: 451px;
+        height: 200px;
+        border-radius: 20px;
+        flex: 0 1 451px;
+        video{
+            border-radius: 10px;
+        }
+    }
+    
+}
+
+footer{
+    height: 10vh;
+    background-color: #000000;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    .links{
+        i{
+            padding: 15px;
+            color: #f0860e;
+            cursor: pointer;
+            font-size: 1.3em;
+        }
+        i:hover{
+            color: #ffffff;
+            transition: .5s;
+        }
+    }
+}
